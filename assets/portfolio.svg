@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="40" viewBox="0 0 148 40" role="img" aria-label="Portfolio">
+  <rect x=".5" y=".5" width="147" height="39" rx="8" fill="#131722" stroke="#334155"/>
+  <g transform="translate(9 7) scale(.05078125)">
+    <circle cx="256" cy="256" r="256" fill="#090A0D"/>
+    <g transform="translate(72 72)" fill="#FFFFFF">
+      <path d="M19.008 283.392L19.008 81.792L57.024 81.792L57.024 165.024L131.904 165.024L131.904 81.792L169.92 81.792L169.92 283.392L131.904 283.392L131.904 199.584L57.024 199.584L57.024 283.392Z"/>
+      <path d="M19.008 283.392L19.008 81.792L89.568 81.792L124.416 257.472L129.6 257.472L164.448 81.792L235.008 81.792L235.008 283.392L198.144 283.392L198.144 109.728L192.96 109.728L158.4 283.392L95.616 283.392L61.056 109.728L55.872 109.728L55.872 283.392Z" transform="translate(113 0)"/>
+    </g>
+  </g>
+  <text x="43" y="25" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="14" fill="#E5E7EB">Portfolio</text>
+  <path d="M126 24l7-7m-6 0h6v6" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

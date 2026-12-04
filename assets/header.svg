@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="334" viewBox="0 0 1000 334" role="img" aria-labelledby="title desc">
+  <title id="title">Hetul Mistry — Software &amp; Product Engineering</title>
+  <desc id="desc">Developer workspace with terminal commands for technical interests and personal website.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1000" y2="334" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08090C"/>
+      <stop offset="1" stop-color="#0D1016"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="999" height="333" rx="13" fill="url(#background)" stroke="#293241"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="14" fill="#94A3B8">
+    <text x="30" y="31">~/github</text>
+    <text x="970" y="31" text-anchor="end">README.md</text>
+  </g>
+  <path d="M30 47H970 M30 298H970" stroke="#293241"/>
+  <!-- Identity: one name, one role, one signature. -->
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="17">
+    <text x="30" y="100" fill="#7DD3FC">hetul@github<tspan fill="#94A3B8">:~$ </tspan><tspan fill="#E5E7EB">whoami</tspan></text>
+    <text x="30" y="241" fill="#38BDF8">~</text>
+    <path d="M50 230l5 6-5 6" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="67" y="241" fill="#E5E7EB">make ideas real<tspan fill="#7DD3FC"> ▌</tspan></text>
+  </g>
+  <text x="28" y="161" font-family="Inter, Arial, sans-serif" font-size="53" font-weight="700" letter-spacing="-1.8" fill="#F4F4F5">Hetul <tspan fill="#7DD3FC">Mistry</tspan></text>
+  <text x="30" y="190" font-family="Inter, Arial, sans-serif" font-size="20" fill="#CBD5E1">Software &amp; Product Engineering</text>
+  <!-- The terminal sits inside the same editor-style window as the original header. -->
+  <rect x="485" y="63" width="485" height="221" rx="10" fill="#0D1016" stroke="#293241"/>
+  <path d="M495 63H960Q970 63 970 73V98H485V73Q485 63 495 63Z" fill="#131722"/>
+  <circle cx="503" cy="80" r="4" fill="#FF5F57"/>
+  <circle cx="516" cy="80" r="4" fill="#FFBD2E"/>
+  <circle cx="529" cy="80" r="4" fill="#28C840"/>
+  <rect x="554" y="64" width="136" height="34" fill="#0D1016"/>
+  <path d="M554 64H690" stroke="#38BDF8" stroke-width="2"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12">
+    <text x="568" y="85" fill="#E5E7EB">terminal</text>
+    <text x="706" y="85" fill="#94A3B8">developer.ts</text>
+  </g>
+  <path d="M485 98H554 M690 98H970" stroke="#293241"/>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="16">
+    <text x="507" y="136" fill="#7DD3FC">hetul@github<tspan fill="#94A3B8">:~$ </tspan><tspan fill="#E5E7EB">cat interests.txt</tspan></text>
+    <path d="M508 152l5 5-5 5" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="526" y="163" fill="#E5E7EB">AI / ML / DL · Data Science</text>
+    <text x="526" y="186" fill="#E5E7EB">Web &amp; Mobile Development</text>
+    <text x="507" y="231" fill="#7DD3FC">hetul@github<tspan fill="#94A3B8">:~$ </tspan><tspan fill="#E5E7EB">cat home.txt</tspan></text>
+    <path d="M508 247l5 5-5 5" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="526" y="258" fill="#E5E7EB">hetulmistry.tech</text>
+  </g>
+  <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12" fill="#94A3B8">
+    <path d="M34 311v12m0-7q12 0 12-5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+    <circle cx="34" cy="310" r="2.4" fill="#0D1016" stroke="#94A3B8"/>
+    <circle cx="34" cy="323" r="2.4" fill="#0D1016" stroke="#94A3B8"/>
+    <circle cx="46" cy="310" r="2.4" fill="#0D1016" stroke="#94A3B8"/>
+    <text x="57" y="321">main</text>
+    <circle cx="843" cy="316" r="3" fill="#34D399"/>
+    <text x="970" y="320" text-anchor="end">work in progress</text>
+  </g>
+</svg>
