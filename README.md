@@ -3,11 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://hetulmistry.tech">
+  <a href="https://hetulmistry.tech" target="_blank" rel="noopener noreferrer">
     <img src="./assets/portfolio.svg" alt="Portfolio" height="40" />
   </a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/hetulmistry">
+  <a href="https://linkedin.com/in/hetulmistry" target="_blank" rel="noopener noreferrer">
     <img src="./assets/linkedin.svg" alt="LinkedIn" height="40" />
   </a>
 </p>
