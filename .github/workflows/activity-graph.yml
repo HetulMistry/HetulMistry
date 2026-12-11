@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Generate activity graph
-        uses: maurodesouza/github-readme-activity-graph-action@v1
+        uses: maurodesouza/github-readme-activity-graph-action@6411849745757299611a795fef822a31ca8d1d02 # v1.0.0
         with:
           username: ${{ github.repository_owner }}
           options: radius=16&theme=react&area=true&hide_border=true&hide_title=true
